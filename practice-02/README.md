@@ -20,7 +20,7 @@
 
 ![组织仓库页面](images/p2-org-repo.png)
 
-*图 1（S1）组织仓库页面：`Learning-Rate-LR/pi-hunnu-2026`，Public，forked from earrendil-works/pi，默认分支 `main`，最新提交 `1e0fe20`。*
+*图 1（S1）组织仓库页面：`Learning-Rate-LR/pi-hunnu-2026`，Public，forked from earendil-works/pi，默认分支 `main`，最新提交 `1e0fe20`。*
 
 本人 clone 后的仓库信息与包目录：
 
