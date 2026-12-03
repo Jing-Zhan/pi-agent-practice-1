@@ -12,7 +12,7 @@
 | 个人作业仓库 | <https://github.com/Jing-Zhan/pi-agent-practice-1> |
 | 小组组织仓库 | <https://github.com/Learning-Rate-LR/pi-hunnu-2026> |
 | 实验目录 | `D:\大三上作业\系统设计与分析\pi-hunnu-2026`（提交 `1e0fe20497ede31346957636d1ee38a2e61f69d0`） |
-| 实验模型 | `deepseek/deepseek-flash`（两次会话同一模型） |
+| 实验模型 | `deepseek-v4-pro`（两次会话使用同一模型，即当前默认模型） |
 
 ## 1. 任务一 给 Agent 循环加两行日志
 
